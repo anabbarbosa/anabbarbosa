@@ -1,8 +1,10 @@
-<svg width="410" height="112" viewBox="0 0 410 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="wnba-engineering — a real-world dataset taken through a full data engineering workflow">
-  <rect x="0.5" y="0.5" width="409" height="111" rx="10" fill="#1d1630" stroke="#2e2642"/>
+<svg width="410" height="152" viewBox="0 0 410 152" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="wnba-engineering — ETL pipeline for WNBA stats: ESPN data modeled with Polars and loaded into PostgreSQL">
+  <rect x="0.5" y="0.5" width="409" height="151" rx="10" fill="#1d1630" stroke="#2e2642"/>
   <text x="20" y="36" font-family="'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="14" font-weight="700" fill="#b4a8e0">wnba-engineering</text>
   <text font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#a89fbf">
-    <tspan x="20" y="66">A real-world dataset taken through a full</tspan>
-    <tspan x="20" y="86">data engineering workflow.</tspan>
+    <tspan x="20" y="66">ETL pipeline for WNBA stats. Extracts game, team and</tspan>
+    <tspan x="20" y="86">player data from ESPN, cleans and models it into fact</tspan>
+    <tspan x="20" y="106">and dimension tables with Polars, and loads it into</tspan>
+    <tspan x="20" y="126">PostgreSQL. Dockerized, with a click CLI.</tspan>
   </text>
 </svg>
