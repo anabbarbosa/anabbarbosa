@@ -17,10 +17,10 @@ I studied Systems Analysis and Development, so I come at data from the software 
 
 ## Projects
 
-<a href="https://github.com/anabbarbosa/wnba-engineering"><img src="assets/project-wnba.svg" alt="wnba-engineering — ETL pipeline for WNBA stats: ESPN data modeled into fact and dimension tables with Polars and loaded into PostgreSQL" width="49%"/></a>
-<a href="https://github.com/anabbarbosa/db-data-agents"><img src="assets/project-agents.svg" alt="db-data-agents — an AI agent for PostgreSQL: ask questions about your database in plain language" width="49%"/></a>
-<a href="https://github.com/anabbarbosa/predictive_race_strategy"><img src="assets/project-race.svg" alt="predictive_race_strategy — predicts Formula 1 lap times with machine learning, then simulates pit stops to find the fastest strategy" width="49%"/></a>
-<a href="https://github.com/anabbarbosa/scout-ai"><img src="assets/project-scout.svg" alt="scout-ai — marketing intelligence hub for beauty retail: tracks Sephora and its competitors and turns what changed into weekly briefings and plays" width="49%"/></a>
+<a href="https://github.com/anabbarbosa/wnba-engineering"><img src="assets/project-wnba.svg?v=2" alt="wnba-engineering — ETL pipeline for WNBA stats: ESPN data modeled into fact and dimension tables with Polars and loaded into PostgreSQL" width="49%"/></a>
+<a href="https://github.com/anabbarbosa/db-data-agents"><img src="assets/project-agents.svg?v=2" alt="db-data-agents — an AI agent for PostgreSQL: ask questions about your database in plain language" width="49%"/></a>
+<a href="https://github.com/anabbarbosa/predictive-race-strategy"><img src="assets/project-race.svg?v=2" alt="predictive-race-strategy — predicts Formula 1 lap times with machine learning, then simulates pit stops to find the fastest strategy" width="49%"/></a>
+<a href="https://github.com/anabbarbosa/scout-ai"><img src="assets/project-scout.svg?v=2" alt="scout-ai — marketing intelligence hub for beauty retail: tracks Sephora and its competitors and turns what changed into weekly briefings and plays" width="49%"/></a>
 
 <br>
 
